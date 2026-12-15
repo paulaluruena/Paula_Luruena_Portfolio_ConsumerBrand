@@ -992,3 +992,18 @@ html:not(.js) .td-body{grid-template-rows:1fr}
 .ws-scores div { display: grid; grid-template-columns: 7.6rem 1fr 1.8rem; align-items: center; gap: 0.5rem; font-size: 0.72rem; }
 .ws-scores i { height: 6px; background: linear-gradient(#7b1d2c, #7b1d2c) no-repeat 0 0 / var(--v) 100%, #e5e0d6; }
 .ws-scores b { font-family: var(--serif); font-weight: 400; font-size: 1rem; text-align: right; }
+
+/* ---------- SpeakEasy ---------- */
+.se-card { position: relative; isolation: isolate; overflow: hidden; width: min(100%, 21.5rem); margin-inline: auto; padding: 1.5rem 1.5rem 1.4rem; border-radius: 22px; background: #2b1e5c; color: #fff5e9; box-shadow: 0 34px 60px -34px rgba(24, 22, 27, 0.6); min-height: 25rem; display: flex; flex-direction: column; align-items: flex-start; }
+.se-card::before { content: ""; position: absolute; z-index: -1; right: -5rem; bottom: 1.5rem; width: 13rem; height: 13rem; border-radius: 50%; background: #e9735a; }
+.se-card::after { content: ""; position: absolute; z-index: -1; right: -1.5rem; bottom: -3rem; width: 7.5rem; height: 7.5rem; border-radius: 12px; background: #b9a9ee; }
+.se-logo { display: flex; align-items: center; gap: 0.6rem; font-weight: 800; font-size: 1.1rem; letter-spacing: -0.02em; }
+.se-mark { display: inline-flex; align-items: center; justify-content: center; gap: 3px; width: 2rem; height: 1.75rem; border-radius: 8px; background: #ffc93c; }
+.se-mark i { width: 3px; height: 0.6rem; border-radius: 2px; background: #2b1e5c; }
+.se-mark i:nth-child(2) { height: 1rem; }
+.se-pill { margin-top: 2.2rem; padding: 0.25rem 0.7rem; border-radius: 999px; background: #ffc93c; color: #2b1e5c; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.se-line { margin-top: 1rem; font-size: 2.15rem; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em; max-width: 15rem; }
+.se-foot { margin-top: auto; padding-top: 2rem; font-size: 0.8rem; max-width: 8rem; line-height: 1.4; }
+.se-row { margin-top: clamp(3rem, 6vw, 5rem); }
+.se-row .se-card { min-height: 22rem; }
+.se-login { margin-top: 0.8rem; }
